@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lean: demostraciones que se compilan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Aprender a escribir demostraciones que una computadora verifica: proposiciones como tipos, tácticas, cuantificadores, reescritura, inducción, conjuntos y funciones, la biblioteca Mathlib, límites, medida y probabilidad, categorías y un proyecto propio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="index">
+<header class="topbar"><a class="brand" href="index.html">Lean: demostraciones que <b>se compilan</b></a><span class="eyebrow">Curso visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<header class="hero">
+  <span class="eyebrow">Curso visual e interactivo · Matemática</span>
+  <h1>Una demostración es un programa: si compila, no tiene saltos</h1>
+  <p class="lede">En papel, una demostración convence a otra persona. En Lean convence a un programa que no acepta «es claro que». Este curso empieza con «si P entonces Q» y termina con un teorema propio, escrito y verificado, con los mismos ejercicios de 365 demostraciones.</p>
+</header>
+
+<section>
+  <h2>Cómo usar este curso</h2>
+  <div class="prose">
+    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 13 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Para quién es.</b> Para quien ya hizo algunas demostraciones a mano (los primeros 45 días de 365 demostraciones, o el curso Lógica y conjuntos) y quiere verificarlas. No hace falta saber programar. Los capítulos 10 a 12 piden conocer antes su tema: límites, medida o categorías.</p>
+    <p><b>Cómo está hecho.</b> Cada capítulo toma demostraciones ya conocidas, las muestra en papel y en Lean, línea por línea, y deja escribir otras. Los laboratorios del curso corren en el navegador y simulan el panel de metas para practicar la idea; las prácticas usan el Lean verdadero, en su editor en línea o instalado. El curso da la herramienta para la capa Lean de 365 demostraciones.</p>
+  </div>
+</section>
+<p class="descargas para-ia">Para leerlo con un asistente de IA: <a href="curso-completo.md" download>el curso completo en Markdown (.md)</a><a href="llms.txt">llms.txt</a></p>
+
+<details class="stage" id="temario" open><summary><h2><span class="pn">Empieza aquí</span> Tabla de contenido</h2></summary>
+  <div class="mods">
+    <a class="mod" href="temario.html"><span class="n">≡</span><b>Tabla de contenido</b><p>Cada capítulo con sus secciones y sus laboratorios.</p></a>
+  </div>
+</details>
+
+<details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> El lenguaje</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="primer-contacto"><span class="n">01</span><b>Primer contacto: el editor, el panel y la primera demostración</b><p>Qué es un asistente de demostración, cómo se abre Lean sin instalar nada y cómo se lee lo que responde.</p></div>
+    <div class="mod soon" data-id="proposiciones-como-tipos"><span class="n">02</span><b>Proposiciones como tipos: demostrar es construir</b><p>Una demostración de P → Q es una función; una de P ∧ Q es un par. Los conectivos, escritos como programas.</p></div>
+    <div class="mod soon" data-id="tacticas"><span class="n">03</span><b>Tácticas: demostrar hablando con la meta</b><p>Las órdenes que transforman lo que falta demostrar: introducir, aplicar, separar, elegir y razonar por casos.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> Las herramientas de todos los días</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="cuantificadores"><span class="n">04</span><b>Para todo y existe</b><p>Tomar un elemento arbitrario, dar un testigo y negar cuantificadores sin equivocarse.</p></div>
+    <div class="mod soon" data-id="igualdad-y-calculo"><span class="n">05</span><b>Igualdad, reescritura y cálculo</b><p>Reemplazar iguales por iguales, encadenar pasos y dejar que Lean haga la aritmética.</p></div>
+    <div class="mod soon" data-id="induccion"><span class="n">06</span><b>Inducción y tipos inductivos</b><p>Los naturales, las listas y los árboles se definen igual, y por eso se demuestra sobre ellos igual.</p></div>
+    <div class="mod soon" data-id="conjuntos-y-funciones"><span class="n">07</span><b>Conjuntos, funciones y relaciones</b><p>Un conjunto es una propiedad; una igualdad de conjuntos se demuestra tomando un elemento.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Mathlib</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="estructuras-y-clases"><span class="n">08</span><b>Estructuras y clases: cómo se define un grupo</b><p>Reunir datos y propiedades en un solo objeto, y por qué un mismo teorema sirve para los enteros y las matrices.</p></div>
+    <div class="mod soon" data-id="buscar-en-mathlib"><span class="n">09</span><b>Buscar en Mathlib y trabajar con una IA</b><p>Cómo se llaman los teoremas, cómo encontrarlos y cómo revisar lo que propone un asistente.</p></div>
+    <div class="mod soon" data-id="limites-y-analisis"><span class="n">10</span><b>Límites y análisis: de ε y N a los filtros</b><p>La definición de siempre escrita en Lean, y la idea con que Mathlib trata todos los límites a la vez.</p></div>
+    <div class="mod soon" data-id="medida-y-probabilidad"><span class="n">11</span><b>Medida y probabilidad en Mathlib</b><p>Cómo se escriben un espacio de probabilidad, una esperanza y un núcleo, y qué teoremas del tomo 1 ya están.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Proyectos</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="categorias-y-monadas"><span class="n">12</span><b>Categorías y mónadas en Lean</b><p>Las mónadas de dos maneras: como parte del lenguaje con que se programa y como objeto matemático en Mathlib.</p></div>
+    <div class="mod soon" data-id="proyecto-propio"><span class="n">13</span><b>Un proyecto propio: formalizar un día de 365</b><p>Elegir un teorema, escribir el plano, llenar los huecos y dejarlo verificado y publicado.</p></div>
+  </div>
+</details>
+
+
+
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+</body>
+</html>
