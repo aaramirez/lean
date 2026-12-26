@@ -9,3 +9,28 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/lean/temario.md)
+
+## Parte 1 · El lenguaje
+
+- [01. Primer contacto](https://aaramirez.github.io/lean/01-primer-contacto.md)
+- [02. Proposiciones como tipos](https://aaramirez.github.io/lean/02-proposiciones-como-tipos.md)
+- [03. Tácticas](https://aaramirez.github.io/lean/03-tacticas.md)
+
+## Parte 2 · Las herramientas de todos los días
+
+- [04. Cuantificadores](https://aaramirez.github.io/lean/04-cuantificadores.md)
+- [05. Igualdad y cálculo](https://aaramirez.github.io/lean/05-igualdad-y-calculo.md)
+- [06. Inducción](https://aaramirez.github.io/lean/06-induccion.md)
+- [07. Conjuntos y funciones](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.md)
+
+## Parte 3 · Mathlib
+
+- [08. Estructuras y clases](https://aaramirez.github.io/lean/08-estructuras-y-clases.md)
+- [09. Buscar en Mathlib](https://aaramirez.github.io/lean/09-buscar-en-mathlib.md)
+- [10. Límites y análisis](https://aaramirez.github.io/lean/10-limites-y-analisis.md)
+- [11. Medida y probabilidad](https://aaramirez.github.io/lean/11-medida-y-probabilidad.md)
+
+## Parte 4 · Proyectos
+
+- [12. Categorías y mónadas](https://aaramirez.github.io/lean/12-categorias-y-monadas.md)
+- [13. Un proyecto propio](https://aaramirez.github.io/lean/13-proyecto-propio.md)

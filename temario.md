@@ -59,11 +59,11 @@ Una demostración de P → Q es una función; una de P ∧ Q es un par. Los cone
 - La máquina de funciones: conecta demostraciones como piezas y construye P → R a partir de P → Q y Q → R
 - Pares y etiquetas: arma una demostración de P ∧ Q → Q ∧ P moviendo las componentes
 - Rellena el hueco: cada hueco muestra el tipo que falta; elige la pieza que encaja
-- ¿Constructiva o clásica? Predice qué leyes de De Morgan necesitan el tercero excluido y comprueba
+- ¿Constructiva o clásica? Predice cuáles de ocho leyes lógicas se construyen sin axiomas y cuáles necesitan uno, y comprueba
 
 **Prácticas**
 
-- Demuestra con términos los días 1 a 7 del tomo 1 que no usan cuantificadores. Qué observar: #print axioms dice cuáles usan la lógica clásica.
+- Demuestra con términos los días 1 a 6 del tomo 1, que no usan cuantificadores. Qué observar: #print axioms dice cuáles usan la lógica clásica.
 
 **La idea clave:** Una proposición es un tipo y una demostración es un programa de ese tipo.
 
@@ -81,9 +81,9 @@ Las órdenes que transforman lo que falta demostrar: introducir, aplicar, separa
 **Laboratorios**
 
 - El panel de metas: aplica tácticas con botones y mira cambiar las hipótesis y la meta en cada paso
+- ¿Atrás o adelante? Resuelve el mismo teorema con apply y con have y compara los árboles
 - Papel y Lean en paralelo: avanza línea por línea en las dos demostraciones a la vez
 - Ordena las líneas: una demostración desarmada que solo compila en el orden correcto
-- ¿Atrás o adelante? Resuelve el mismo teorema con apply y con have y compara los árboles
 
 **Prácticas**
 
@@ -156,10 +156,10 @@ Los naturales, las listas y los árboles se definen igual, y por eso se demuestr
 
 **Laboratorios**
 
+- ¿Termina? Decide si una función recursiva baja en cada llamada
 - Fichas de dominó: quita el caso base o el paso y mira hasta dónde llega la demostración
 - La suma de 1 a n en papel, en dibujo y en Lean, sincronizada
 - Un caso por constructor: define un tipo y mira el principio de inducción que resulta
-- ¿Termina? Decide si una función recursiva baja en cada llamada
 
 **Prácticas**
 
@@ -183,8 +183,8 @@ Un conjunto es una propiedad; una igualdad de conjuntos se demuestra tomando un 
 
 - Tomar un elemento: sigue un punto por las regiones de un diagrama de Venn mientras avanza la demostración
 - Imagen e imagen inversa: arma una función con flechas y mira cuál respeta la intersección
-- La diagonal de Cantor: propón una función de A en sus partes y mira el subconjunto que se escapa
 - Bien definida o no: elige una función en las clases y busca dos representantes que la contradigan
+- La diagonal de Cantor: propón una función de A en sus partes y mira el subconjunto que se escapa
 
 **Prácticas**
 
@@ -209,9 +209,9 @@ Reunir datos y propiedades en un solo objeto, y por qué un mismo teorema sirve 
 
 **Laboratorios**
 
+- Sigue la instancia: mira la búsqueda que hace Lean para encontrar una suma
 - La escalera algebraica: elige propiedades y mira qué estructura resulta y qué ejemplos la cumplen
 - Llena la ficha: completa los campos de un monoide y mira cuál propiedad falla
-- Sigue la instancia: mira la búsqueda que hace Lean para encontrar una suma
 - ¿De dónde vino esa flecha? Identifica las coerciones en una expresión
 
 **Prácticas**
@@ -234,9 +234,9 @@ Cómo se llaman los teoremas, cómo encontrarlos y cómo revisar lo que propone 
 **Laboratorios**
 
 - Adivina el nombre: arma el nombre de un teorema a partir de su enunciado
+- El filtro de búsqueda: agrega condiciones a un patrón y mira cómo se reduce la lista
 - Del enunciado general al caso: reemplaza cada variable hasta llegar a los números reales
 - Auditoría: encuentra cuál de cuatro demostraciones que compilan demuestra otra cosa
-- El filtro de búsqueda: agrega condiciones a un patrón y mira cómo se reduce la lista
 
 **Prácticas**
 
@@ -260,8 +260,8 @@ La definición de siempre escrita en Lean, y la idea con que Mathlib trata todos
 **Laboratorios**
 
 - El juego de ε y N: el rival elige ε y tú respondes con N
-- Un filtro por dentro: elige qué conjuntos son «casi todo» y mira qué límite resulta
 - La cadena de desigualdades: justifica cada paso de una cota
+- Un filtro por dentro: elige qué conjuntos son «casi todo» y mira qué límite resulta
 - Un límite, tres dibujos: sucesión, punto e infinito con la misma definición
 
 **Prácticas**
@@ -284,9 +284,9 @@ Cómo se escriben un espacio de probabilidad, una esperanza y un núcleo, y qué
 
 **Laboratorios**
 
-- Traduce el enunciado: une cada notación de probabilidad con su forma en Mathlib
-- ¿Qué hipótesis falta? Quita una condición de convergencia dominada y mira el contraejemplo
 - De simples a medibles: mira la escalera que usa la inducción sobre funciones medibles
+- ¿Qué hipótesis falta? Quita una condición de convergencia dominada y mira el contraejemplo
+- Traduce el enunciado: une cada notación de probabilidad con su forma en Mathlib
 - El mapa del tomo 1: elige un día y mira si su teorema está en Mathlib, en otro proyecto o por hacer
 
 **Prácticas**
@@ -338,9 +338,9 @@ Elegir un teorema, escribir el plano, llenar los huecos y dejarlo verificado y p
 
 **Laboratorios**
 
-- El plano: parte un teorema en lemas y mira cuáles se pueden hacer en paralelo
 - ¿El enunciado es el correcto? Encuentra el caso límite que lo vuelve trivial o falso
 - Del papel al plano: marca en una demostración las frases que esconden un lema
+- El plano: parte un teorema en lemas y mira cuáles se pueden hacer en paralelo
 - Tablero del proyecto: cierra huecos y mira qué teoremas quedan verificados de verdad
 
 **Prácticas**
