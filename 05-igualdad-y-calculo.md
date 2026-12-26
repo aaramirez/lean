@@ -23,7 +23,7 @@ Este capítulo parte de una demostración en papel, la del día 9 de [365 demost
 
 **Demostración · [Teorema 5.1](https://aaramirez.github.io/lean/05-igualdad-y-calculo.html#lean05-par-par).** *Idea:* un número par es el doble de algo, así que la suma de dos dobles es el doble de la suma.
 
-Lean define «$m$ es par» como «existe un entero $r$ con $m=r+r$» (en papel casi siempre se escribe $2r$, que es lo mismo). Sean $m=r+r$ y $n=s+s$. Entonces $m+n=(r+r)+(s+s)=(r+s)+(r+s)$, y eso dice que $m+n$ es par, con $r+s$ como la mitad. $\blacksquare$
+Lean define «$m$ es par» como «existe un entero $r$ con $m=r+r$» (en papel casi siempre se escribe $2r$, que es lo mismo). Sean $m=r+r$ y $n=s+s$. Entonces $m+n=(r+r)+(s+s)=(r+s)+(r+s)$, y eso dice que $m+n$ es par, con $r+s$ como la mitad.
 
 ∎
 

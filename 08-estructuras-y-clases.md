@@ -19,7 +19,7 @@ En papel, un **monoide** (*monoid*) es un conjunto con una operación asociativa
 
 **Teorema 8.1** (unicidad del neutro). Sea $M$ un conjunto con una operación asociativa $\cdot$ y un elemento $1$ tal que $1 \cdot a = a = a \cdot 1$ para todo $a$. Si $e$ cumple $e \cdot a = a$ para todo $a$, entonces $e = 1$.
 
-**Demostración · [Teorema 8.1](https://aaramirez.github.io/lean/08-estructuras-y-clases.html#lean08-neutro).** Como $1$ es neutro por la derecha, $e = e \cdot 1$. Como $e$ es neutro por la izquierda, aplicado a $a = 1$ da $e \cdot 1 = 1$. Entonces $e = 1$. $\blacksquare$
+**Demostración · [Teorema 8.1](https://aaramirez.github.io/lean/08-estructuras-y-clases.html#lean08-neutro).** Como $1$ es neutro por la derecha, $e = e \cdot 1$. Como $e$ es neutro por la izquierda, aplicado a $a = 1$ da $e \cdot 1 = 1$. Entonces $e = 1$.
 
 ∎
 

@@ -29,7 +29,7 @@ $$
 |L - M| \le |L - a_n| + |a_n - M| < \varepsilon + \varepsilon = |L - M|,
 $$
 
-que es absurdo. $\blacksquare$
+que es absurdo.
 
 ∎
 
@@ -183,7 +183,7 @@ $$
 L - \varepsilon < a_n \le b_n \le c_n < L + \varepsilon,
 $$
 
-luego $|b_n - L| < \varepsilon$. $\blacksquare$
+luego $|b_n - L| < \varepsilon$.
 
 ∎
 

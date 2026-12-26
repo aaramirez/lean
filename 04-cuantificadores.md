@@ -25,7 +25,7 @@ $$
 
 **Demostración · [Teorema 4.1](https://aaramirez.github.io/lean/04-cuantificadores.html#lean04-dia7).** ($\Rightarrow$) Supón que no todos cumplen $P$. Si no existiera ningún $x$ que la incumple, todos la cumplirían, contra la hipótesis. Luego existe un $x$ con $\neg P(x)$.
 
-($\Leftarrow$) Supón que $x_0$ cumple $\neg P(x_0)$. Si todos cumplieran $P$, en particular $x_0$ cumpliría $P(x_0)$, y eso contradice $\neg P(x_0)$. $\blacksquare$
+($\Leftarrow$) Supón que $x_0$ cumple $\neg P(x_0)$. Si todos cumplieran $P$, en particular $x_0$ cumpliría $P(x_0)$, y eso contradice $\neg P(x_0)$.
 
 ∎
 
@@ -389,7 +389,7 @@ $$
 \exists x\;\forall y\; P(x,y)\ \Longrightarrow\ \forall y\;\exists x\; P(x,y).\tag{4.2}
 $$
 
-**Demostración · [Teorema 4.3](https://aaramirez.github.io/lean/04-cuantificadores.html#lean04-dia8).** Sea $x_0$ un testigo del primer «existe»: $P(x_0,y)$ para todo $y$. Dado $y$ cualquiera, el mismo $x_0$ sirve, porque $P(x_0,y)$ es una de las instancias que da $x_0$. $\blacksquare$
+**Demostración · [Teorema 4.3](https://aaramirez.github.io/lean/04-cuantificadores.html#lean04-dia8).** Sea $x_0$ un testigo del primer «existe»: $P(x_0,y)$ para todo $y$. Dado $y$ cualquiera, el mismo $x_0$ sirve, porque $P(x_0,y)$ es una de las instancias que da $x_0$.
 
 ∎
 

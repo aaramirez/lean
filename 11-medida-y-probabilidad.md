@@ -25,7 +25,7 @@ $$
 
 Si $\mu=P$ es una probabilidad y $f=X$ una variable aleatoria, es $P(X\ge a)\le \mathbb E[X]/a$.
 
-**Demostración · [Teorema 11.1](https://aaramirez.github.io/lean/11-medida-y-probabilidad.html#lean11-markov).** Sea $A=\{f\ge a\}$ y $\mathbf 1_A$ su **indicador** (*indicator function*: vale 1 en $A$ y 0 fuera). En cada punto, $f\ge a\cdot\mathbf 1_A$: dentro de $A$ vale $f\ge a$, y fuera de $A$ el lado derecho es $0\le f$. La integral es monótona, así que $\int f\,d\mu\ge\int a\mathbf 1_A\,d\mu = a\,\mu(A)$. $\blacksquare$
+**Demostración · [Teorema 11.1](https://aaramirez.github.io/lean/11-medida-y-probabilidad.html#lean11-markov).** Sea $A=\{f\ge a\}$ y $\mathbf 1_A$ su **indicador** (*indicator function*: vale 1 en $A$ y 0 fuera). En cada punto, $f\ge a\cdot\mathbf 1_A$: dentro de $A$ vale $f\ge a$, y fuera de $A$ el lado derecho es $0\le f$. La integral es monótona, así que $\int f\,d\mu\ge\int a\mathbf 1_A\,d\mu = a\,\mu(A)$.
 
 ∎
 

@@ -2599,7 +2599,7 @@ $$
 
 **Demostración · [Teorema 4.1](https://aaramirez.github.io/lean/04-cuantificadores.html#lean04-dia7).** ($\Rightarrow$) Supón que no todos cumplen $P$. Si no existiera ningún $x$ que la incumple, todos la cumplirían, contra la hipótesis. Luego existe un $x$ con $\neg P(x)$.
 
-($\Leftarrow$) Supón que $x_0$ cumple $\neg P(x_0)$. Si todos cumplieran $P$, en particular $x_0$ cumpliría $P(x_0)$, y eso contradice $\neg P(x_0)$. $\blacksquare$
+($\Leftarrow$) Supón que $x_0$ cumple $\neg P(x_0)$. Si todos cumplieran $P$, en particular $x_0$ cumpliría $P(x_0)$, y eso contradice $\neg P(x_0)$.
 
 ∎
 
@@ -2963,7 +2963,7 @@ $$
 \exists x\;\forall y\; P(x,y)\ \Longrightarrow\ \forall y\;\exists x\; P(x,y).\tag{4.2}
 $$
 
-**Demostración · [Teorema 4.3](https://aaramirez.github.io/lean/04-cuantificadores.html#lean04-dia8).** Sea $x_0$ un testigo del primer «existe»: $P(x_0,y)$ para todo $y$. Dado $y$ cualquiera, el mismo $x_0$ sirve, porque $P(x_0,y)$ es una de las instancias que da $x_0$. $\blacksquare$
+**Demostración · [Teorema 4.3](https://aaramirez.github.io/lean/04-cuantificadores.html#lean04-dia8).** Sea $x_0$ un testigo del primer «existe»: $P(x_0,y)$ para todo $y$. Dado $y$ cualquiera, el mismo $x_0$ sirve, porque $P(x_0,y)$ es una de las instancias que da $x_0$.
 
 ∎
 
@@ -3315,7 +3315,7 @@ Este capítulo parte de una demostración en papel, la del día 9 de [365 demost
 
 **Demostración · [Teorema 5.1](https://aaramirez.github.io/lean/05-igualdad-y-calculo.html#lean05-par-par).** *Idea:* un número par es el doble de algo, así que la suma de dos dobles es el doble de la suma.
 
-Lean define «$m$ es par» como «existe un entero $r$ con $m=r+r$» (en papel casi siempre se escribe $2r$, que es lo mismo). Sean $m=r+r$ y $n=s+s$. Entonces $m+n=(r+r)+(s+s)=(r+s)+(r+s)$, y eso dice que $m+n$ es par, con $r+s$ como la mitad. $\blacksquare$
+Lean define «$m$ es par» como «existe un entero $r$ con $m=r+r$» (en papel casi siempre se escribe $2r$, que es lo mismo). Sean $m=r+r$ y $n=s+s$. Entonces $m+n=(r+r)+(s+s)=(r+s)+(r+s)$, y eso dice que $m+n$ es par, con $r+s$ como la mitad.
 
 ∎
 
@@ -4206,7 +4206,7 @@ $$
 2\bigl(0+\dots+n+(n+1)\bigr)=2(0+\dots+n)+2(n+1)=n(n+1)+2(n+1)=(n+1)(n+2),
 $$
 
-y esa es la afirmación para $n+1$. $\blacksquare$
+y esa es la afirmación para $n+1$.
 
 ∎
 
@@ -5272,7 +5272,7 @@ Empecemos con una demostración en papel, la del día 21: si $A\subseteq B$ y $B
 
 **Teorema 7.1** (la inclusión es transitiva (día 21)). Sean $A$, $B$ y $C$ conjuntos con $A\subseteq B$ y $B\subseteq C$. Entonces $A\subseteq C$.
 
-**Demostración · [Teorema 7.1](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-inclusion).** Sea $x\in A$. Como $A\subseteq B$, resulta $x\in B$. Como $B\subseteq C$, resulta $x\in C$. Como $x$ era un elemento cualquiera de $A$, todo elemento de $A$ está en $C$. $\blacksquare$
+**Demostración · [Teorema 7.1](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-inclusion).** Sea $x\in A$. Como $A\subseteq B$, resulta $x\in B$. Como $B\subseteq C$, resulta $x\in C$. Como $x$ era un elemento cualquiera de $A$, todo elemento de $A$ está en $C$.
 
 ∎
 
@@ -5349,7 +5349,7 @@ Esta es la demostración del día 23 en papel:
 
 **Teorema 7.3** (la intersección distribuye sobre la unión (día 23)). Para tres conjuntos cualesquiera, $A\cap(B\cup C)=(A\cap B)\cup(A\cap C)$.
 
-**Demostración · [Teorema 7.3](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-distributiva).** Se prueba cada inclusión. ($\subseteq$) Sea $x\in A\cap(B\cup C)$: entonces $x\in A$ y $x\in B\cup C$. Si $x\in B$, entonces $x\in A\cap B$; si $x\in C$, entonces $x\in A\cap C$. En los dos casos $x\in(A\cap B)\cup(A\cap C)$. ($\supseteq$) Sea $x\in(A\cap B)\cup(A\cap C)$. Si $x\in A\cap B$, entonces $x\in A$ y $x\in B\subseteq B\cup C$. Si $x\in A\cap C$, igual con $C$. En los dos casos $x\in A\cap(B\cup C)$. $\blacksquare$
+**Demostración · [Teorema 7.3](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-distributiva).** Se prueba cada inclusión. ($\subseteq$) Sea $x\in A\cap(B\cup C)$: entonces $x\in A$ y $x\in B\cup C$. Si $x\in B$, entonces $x\in A\cap B$; si $x\in C$, entonces $x\in A\cap C$. En los dos casos $x\in(A\cap B)\cup(A\cap C)$. ($\supseteq$) Sea $x\in(A\cap B)\cup(A\cap C)$. Si $x\in A\cap B$, entonces $x\in A$ y $x\in B\subseteq B\cup C$. Si $x\in A\cap C$, igual con $C$. En los dos casos $x\in A\cap(B\cup C)$.
 
 ∎
 
@@ -5473,7 +5473,7 @@ El día 24 es la ley de De Morgan para familias: el complemento de una unión es
 
 **Teorema 7.5** (De Morgan para familias (día 24)). Para una familia $(A_i)_{i\in I}$ de subconjuntos de $X$, $\bigl(\bigcup_i A_i\bigr)^{c}=\bigcap_i A_i^{c}$.
 
-**Demostración · [Teorema 7.5](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-demorgan).** Sea $x\in X$. Entonces $x\in(\bigcup_iA_i)^c$ si y solo si no existe $i$ con $x\in A_i$, si y solo si para todo $i$ se tiene $x\notin A_i$, si y solo si $x\in\bigcap_iA_i^c$. $\blacksquare$
+**Demostración · [Teorema 7.5](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-demorgan).** Sea $x\in X$. Entonces $x\in(\bigcup_iA_i)^c$ si y solo si no existe $i$ con $x\in A_i$, si y solo si para todo $i$ se tiene $x\notin A_i$, si y solo si $x\in\bigcap_iA_i^c$.
 
 ∎
 
@@ -5519,7 +5519,7 @@ La imagen `f '' A` (*image*) es `{y | ∃ a ∈ A, f a = y}`: pertenecer a ella 
 
 **Teorema 7.7** (la imagen inversa respeta la unión (día 32)). Para $f\colon X\to Y$ y $A,B\subseteq Y$, $f^{-1}(A\cup B)=f^{-1}(A)\cup f^{-1}(B)$.
 
-**Demostración · [Teorema 7.7](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-preimagen).** Para $x\in X$: $x\in f^{-1}(A\cup B)$ si y solo si $f(x)\in A\cup B$, si y solo si $f(x)\in A$ o $f(x)\in B$, si y solo si $x\in f^{-1}(A)$ o $x\in f^{-1}(B)$. $\blacksquare$
+**Demostración · [Teorema 7.7](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-preimagen).** Para $x\in X$: $x\in f^{-1}(A\cup B)$ si y solo si $f(x)\in A\cup B$, si y solo si $f(x)\in A$ o $f(x)\in B$, si y solo si $x\in f^{-1}(A)$ o $x\in f^{-1}(B)$.
 
 ∎
 
@@ -5543,7 +5543,7 @@ Las dos flechas se cierran con la misma hipótesis porque las fórmulas son la m
 
 **Teorema 7.8** (la imagen de una intersección (día 33)). Para $f\colon X\to Y$ y $A,B\subseteq X$, $f(A\cap B)\subseteq f(A)\cap f(B)$.
 
-**Demostración · [Teorema 7.8](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-imagen).** Sea $y\in f(A\cap B)$: hay $x\in A\cap B$ con $f(x)=y$. Como $x\in A$, $y=f(x)\in f(A)$; como $x\in B$, $y\in f(B)$. $\blacksquare$
+**Demostración · [Teorema 7.8](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-imagen).** Sea $y\in f(A\cap B)$: hay $x\in A\cap B$ con $f(x)=y$. Como $x\in A$, $y=f(x)\in f(A)$; como $x\in B$, $y\in f(B)$.
 
 ∎
 
@@ -5628,7 +5628,7 @@ Una función es **inyectiva** (*injective*) si nunca junta a dos elementos disti
 
 **Teorema 7.10** (la composición de inyectivas (día 30)). Si $f\colon X\to Y$ y $g\colon Y\to Z$ son inyectivas, $g\circ f$ es inyectiva.
 
-**Demostración · [Teorema 7.10](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-iny-comp).** Sean $a,b\in X$ con $g(f(a))=g(f(b))$. Como $g$ es inyectiva, $f(a)=f(b)$. Como $f$ es inyectiva, $a=b$. $\blacksquare$
+**Demostración · [Teorema 7.10](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-iny-comp).** Sean $a,b\in X$ con $g(f(a))=g(f(b))$. Como $g$ es inyectiva, $f(a)=f(b)$. Como $f$ es inyectiva, $a=b$.
 
 ∎
 
@@ -5697,7 +5697,7 @@ Una **relación de equivalencia** (*equivalence relation*) es reflexiva, simétr
 
 **Teorema 7.12** (la congruencia es una equivalencia (día 35)). En $\mathbb Z$, «$a\sim b$ si $a$ y $b$ tienen el mismo resto al dividir por $n$» es reflexiva, simétrica y transitiva.
 
-**Demostración · [Teorema 7.12](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-congruencia).** Reflexiva: $a$ tiene el mismo resto que $a$. Simétrica: si $a$ y $b$ tienen el mismo resto, $b$ y $a$ también. Transitiva: si $a$ y $b$ lo comparten, y $b$ y $c$ también, entonces $a$ y $c$. $\blacksquare$
+**Demostración · [Teorema 7.12](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-congruencia).** Reflexiva: $a$ tiene el mismo resto que $a$. Simétrica: si $a$ y $b$ tienen el mismo resto, $b$ y $a$ también. Transitiva: si $a$ y $b$ lo comparten, y $b$ y $c$ también, entonces $a$ y $c$.
 
 ∎
 
@@ -5757,7 +5757,7 @@ Después del laboratorio, la regla de Lean. Para definir una función sobre un c
 
 **Teorema 7.14** (una función bien definida en el cociente (día 37)). La función $[a]\mapsto a \bmod 3$ está bien definida sobre las clases de $\mathbb Z$ módulo $6$: si $a\equiv b\pmod 6$, entonces $a\equiv b\pmod 3$.
 
-**Demostración · [Teorema 7.14](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-bien-definida).** Si $a\equiv b\pmod 6$, entonces $6$ divide a $a-b$. Como $3$ divide a $6$, también divide a $a-b$. $\blacksquare$
+**Demostración · [Teorema 7.14](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-bien-definida).** Si $a\equiv b\pmod 6$, entonces $6$ divide a $a-b$. Como $3$ divide a $6$, también divide a $a-b$.
 
 ∎
 
@@ -5846,7 +5846,7 @@ El día 39 dice que ninguna función de un conjunto en el conjunto de sus partes
 >
 > Se usa en la página: https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#07-lab-4
 
-**Demostración · [Teorema 7.15](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-cantor).** Sea $f\colon X\to\mathcal P(X)$ y $D=\{x\in X : x\notin f(x)\}$. Si $f$ fuera sobreyectiva, habría $a$ con $f(a)=D$. Entonces $a\in D$ si y solo si $a\notin f(a)$ (definición de $D$), y como $f(a)=D$, $a\in f(a)$ si y solo si $a\notin f(a)$. Una proposición equivalente a su negación es contradictoria. $\blacksquare$
+**Demostración · [Teorema 7.15](https://aaramirez.github.io/lean/07-conjuntos-y-funciones.html#lean07-cantor).** Sea $f\colon X\to\mathcal P(X)$ y $D=\{x\in X : x\notin f(x)\}$. Si $f$ fuera sobreyectiva, habría $a$ con $f(a)=D$. Entonces $a\in D$ si y solo si $a\notin f(a)$ (definición de $D$), y como $f(a)=D$, $a\in f(a)$ si y solo si $a\notin f(a)$. Una proposición equivalente a su negación es contradictoria.
 
 ∎
 
@@ -6157,7 +6157,7 @@ En papel, un **monoide** (*monoid*) es un conjunto con una operación asociativa
 
 **Teorema 8.1** (unicidad del neutro). Sea $M$ un conjunto con una operación asociativa $\cdot$ y un elemento $1$ tal que $1 \cdot a = a = a \cdot 1$ para todo $a$. Si $e$ cumple $e \cdot a = a$ para todo $a$, entonces $e = 1$.
 
-**Demostración · [Teorema 8.1](https://aaramirez.github.io/lean/08-estructuras-y-clases.html#lean08-neutro).** Como $1$ es neutro por la derecha, $e = e \cdot 1$. Como $e$ es neutro por la izquierda, aplicado a $a = 1$ da $e \cdot 1 = 1$. Entonces $e = 1$. $\blacksquare$
+**Demostración · [Teorema 8.1](https://aaramirez.github.io/lean/08-estructuras-y-clases.html#lean08-neutro).** Como $1$ es neutro por la derecha, $e = e \cdot 1$. Como $e$ es neutro por la izquierda, aplicado a $a = 1$ da $e \cdot 1 = 1$. Entonces $e = 1$.
 
 ∎
 
@@ -7832,7 +7832,7 @@ $$
 |L - M| \le |L - a_n| + |a_n - M| < \varepsilon + \varepsilon = |L - M|,
 $$
 
-que es absurdo. $\blacksquare$
+que es absurdo.
 
 ∎
 
@@ -7986,7 +7986,7 @@ $$
 L - \varepsilon < a_n \le b_n \le c_n < L + \varepsilon,
 $$
 
-luego $|b_n - L| < \varepsilon$. $\blacksquare$
+luego $|b_n - L| < \varepsilon$.
 
 ∎
 
@@ -8600,7 +8600,7 @@ $$
 
 Si $\mu=P$ es una probabilidad y $f=X$ una variable aleatoria, es $P(X\ge a)\le \mathbb E[X]/a$.
 
-**Demostración · [Teorema 11.1](https://aaramirez.github.io/lean/11-medida-y-probabilidad.html#lean11-markov).** Sea $A=\{f\ge a\}$ y $\mathbf 1_A$ su **indicador** (*indicator function*: vale 1 en $A$ y 0 fuera). En cada punto, $f\ge a\cdot\mathbf 1_A$: dentro de $A$ vale $f\ge a$, y fuera de $A$ el lado derecho es $0\le f$. La integral es monótona, así que $\int f\,d\mu\ge\int a\mathbf 1_A\,d\mu = a\,\mu(A)$. $\blacksquare$
+**Demostración · [Teorema 11.1](https://aaramirez.github.io/lean/11-medida-y-probabilidad.html#lean11-markov).** Sea $A=\{f\ge a\}$ y $\mathbf 1_A$ su **indicador** (*indicator function*: vale 1 en $A$ y 0 fuera). En cada punto, $f\ge a\cdot\mathbf 1_A$: dentro de $A$ vale $f\ge a$, y fuera de $A$ el lado derecho es $0\le f$. La integral es monótona, así que $\int f\,d\mu\ge\int a\mathbf 1_A\,d\mu = a\,\mu(A)$.
 
 ∎
 
@@ -10810,7 +10810,7 @@ Un proyecto es otra escala que un ejercicio: varios resultados que se apoyan uno
 
 **Teorema 13.2** (día 50, infinitos primos). Para todo natural $n$ existe un número primo $p$ con $n\le p$.
 
-**Demostración · [Teorema 13.2](https://aaramirez.github.io/lean/13-proyecto-propio.html#lean13-primos).** Sea $N=n!+1$. Primero, $N\ne1$, porque $n!\ge1$. Todo número distinto de 1 tiene algún divisor primo; sea $p$ el menor divisor de $N$ mayor que 1 (es primo). Veamos que $n\le p$. Si fuera $p<n$, entonces $p$ sería uno de los factores de $n!=1\cdot2\cdots n$, y dividiría a $n!$. Pero $p$ también divide a $N=n!+1$, así que divide a la diferencia $N-n!=1$, y ningún primo divide a 1. Esa contradicción prueba $n\le p$. $\blacksquare$
+**Demostración · [Teorema 13.2](https://aaramirez.github.io/lean/13-proyecto-propio.html#lean13-primos).** Sea $N=n!+1$. Primero, $N\ne1$, porque $n!\ge1$. Todo número distinto de 1 tiene algún divisor primo; sea $p$ el menor divisor de $N$ mayor que 1 (es primo). Veamos que $n\le p$. Si fuera $p<n$, entonces $p$ sería uno de los factores de $n!=1\cdot2\cdots n$, y dividiría a $n!$. Pero $p$ también divide a $N=n!+1$, así que divide a la diferencia $N-n!=1$, y ningún primo divide a 1. Esa contradicción prueba $n\le p$.
 
 ∎
 

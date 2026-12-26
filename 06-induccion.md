@@ -29,7 +29,7 @@ $$
 2\bigl(0+\dots+n+(n+1)\bigr)=2(0+\dots+n)+2(n+1)=n(n+1)+2(n+1)=(n+1)(n+2),
 $$
 
-y esa es la afirmación para $n+1$. $\blacksquare$
+y esa es la afirmación para $n+1$.
 
 ∎
 

@@ -23,7 +23,7 @@ Un proyecto es otra escala que un ejercicio: varios resultados que se apoyan uno
 
 **Teorema 13.2** (día 50, infinitos primos). Para todo natural $n$ existe un número primo $p$ con $n\le p$.
 
-**Demostración · [Teorema 13.2](https://aaramirez.github.io/lean/13-proyecto-propio.html#lean13-primos).** Sea $N=n!+1$. Primero, $N\ne1$, porque $n!\ge1$. Todo número distinto de 1 tiene algún divisor primo; sea $p$ el menor divisor de $N$ mayor que 1 (es primo). Veamos que $n\le p$. Si fuera $p<n$, entonces $p$ sería uno de los factores de $n!=1\cdot2\cdots n$, y dividiría a $n!$. Pero $p$ también divide a $N=n!+1$, así que divide a la diferencia $N-n!=1$, y ningún primo divide a 1. Esa contradicción prueba $n\le p$. $\blacksquare$
+**Demostración · [Teorema 13.2](https://aaramirez.github.io/lean/13-proyecto-propio.html#lean13-primos).** Sea $N=n!+1$. Primero, $N\ne1$, porque $n!\ge1$. Todo número distinto de 1 tiene algún divisor primo; sea $p$ el menor divisor de $N$ mayor que 1 (es primo). Veamos que $n\le p$. Si fuera $p<n$, entonces $p$ sería uno de los factores de $n!=1\cdot2\cdots n$, y dividiría a $n!$. Pero $p$ también divide a $N=n!+1$, así que divide a la diferencia $N-n!=1$, y ningún primo divide a 1. Esa contradicción prueba $n\le p$.
 
 ∎
 
